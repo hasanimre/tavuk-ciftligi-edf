@@ -1,0 +1,93 @@
+[10.002 sn] Tavuk 7 acikti
+[10.006 sn] Tavuk 7 yemlige girdi (olume 3 sn vardi)
+[12.002 sn] Tavuk 3 acikti
+[12.002 sn] Tavuk 3 yemlige girdi (olume 7 sn vardi)
+[15.011 sn] Tavuk 1 acikti
+[15.011 sn] Tavuk 1 yemlige girdi (olume 6 sn vardi)
+[18.003 sn] Tavuk 5 acikti
+[18.003 sn] Tavuk 5 yemlige girdi (olume 8 sn vardi)
+[19.007 sn] Tavuk 9 acikti
+[19.007 sn] Tavuk 9 yemlige girdi (olume 9 sn vardi)
+[20.017 sn] Tavuk 0 acikti
+[20.017 sn] Tavuk 0 yemlige girdi (olume 10 sn vardi)
+[22.006 sn] Tavuk 6 acikti
+[23.034 sn] Tavuk 7 acikti
+[23.034 sn] KESINTI: Tavuk 7 geldi, Tavuk 0 kovuldu
+[23.034 sn] Tavuk 7 yemlige girdi (olume 4 sn vardi)
+[23.034 sn] Tavuk 0 kovuldu, 3 sn yedi
+[24.01 sn] Tavuk 6 yemlige girdi (olume 12 sn vardi)
+[25.003 sn] Tavuk 2 acikti
+[25.003 sn] KESINTI: Tavuk 2 geldi, Tavuk 6 kovuldu
+[25.003 sn] Tavuk 2 yemlige girdi (olume 11 sn vardi)
+[26.01 sn] Tavuk 6 yemlige girdi (olume 10 sn vardi)
+[27.037 sn] Tavuk 0 acikti
+[27.037 sn] Tavuk 0 yemlige girdi (olume 10 sn vardi)
+[28.004 sn] Tavuk 8 acikti
+[29.016 sn] Tavuk 3 acikti
+[29.016 sn] KESINTI: Tavuk 3 geldi, Tavuk 0 kovuldu
+[29.016 sn] Tavuk 3 yemlige girdi (olume 7 sn vardi)
+[29.016 sn] Tavuk 0 kovuldu, 1 sn yedi
+[30.003 sn] Tavuk 4 acikti
+[30.35 sn] Tavuk 0 acikti
+[34.013 sn] Tavuk 1 acikti
+[34.018 sn] Tavuk 8 yemlige girdi (olume 5 sn vardi)
+[36.012 sn] Tavuk 1 yemlige girdi (olume 4 sn vardi)
+[36.043 sn] Tavuk 7 acikti
+[37.007 sn] Tavuk 7 yemlige girdi (olume 3 sn vardi)
+[40.015 sn] Tavuk 0 yemlige girdi (olume 0 sn vardi)
+[40.015 sn] Tavuk 4 yemlige girdi (olume 17 sn vardi)
+[42.012 sn] Tavuk 5 acikti
+[42.012 sn] KESINTI: Tavuk 5 geldi, Tavuk 4 kovuldu
+[42.012 sn] Tavuk 5 yemlige girdi (olume 8 sn vardi)
+[42.012 sn] Tavuk 4 kovuldu, 1 sn yedi
+[44.025 sn] Tavuk 4 acikti
+[45.013 sn] Tavuk 9 acikti
+[46.019 sn] Tavuk 3 acikti
+[48.015 sn] Tavuk 3 yemlige girdi (olume 5 sn vardi)
+[48.019 sn] Tavuk 9 yemlige girdi (olume 6 sn vardi)
+[50.023 sn] Tavuk 7 acikti
+[50.023 sn] KESINTI: Tavuk 7 geldi, Tavuk 9 kovuldu
+[50.023 sn] Tavuk 7 yemlige girdi (olume 4 sn vardi)
+[50.023 sn] Tavuk 9 kovuldu, 2 sn yedi
+[53.017 sn] Tavuk 4 yemlige girdi (olume 19 sn vardi)
+[55.027 sn] Tavuk 1 acikti
+[55.027 sn] Tavuk 1 yemlige girdi (olume 6 sn vardi)
+[55.452 sn] Tavuk 9 acikti
+[55.452 sn] Tavuk 9 yemlige girdi (olume 10 sn vardi)
+[58.016 sn] Tavuk 6 acikti
+[59.038 sn] Tavuk 6 yemlige girdi (olume 13 sn vardi)
+[62.007 sn] Tavuk 2 acikti
+[62.007 sn] KESINTI: Tavuk 2 geldi, Tavuk 6 kovuldu
+[62.007 sn] Tavuk 2 yemlige girdi (olume 11 sn vardi)
+[62.007 sn] Tavuk 6 kovuldu, 2 sn yedi
+[63.025 sn] Tavuk 7 acikti
+[63.025 sn] Tavuk 7 yemlige girdi (olume 4 sn vardi)
+[65.017 sn] Tavuk 3 acikti
+[65.017 sn] KESINTI: Tavuk 3 geldi, Tavuk 2 kovuldu
+[65.017 sn] Tavuk 3 yemlige girdi (olume 7 sn vardi)
+[65.017 sn] Tavuk 2 kovuldu, 3 sn yedi
+[66.015 sn] Tavuk 5 acikti
+[66.026 sn] Tavuk 5 yemlige girdi (olume 7 sn vardi)
+[66.414 sn] Tavuk 6 acikti
+[68.021 sn] Tavuk 6 yemlige girdi (olume 13 sn vardi)
+[71.274 sn] Tavuk 2 acikti
+[71.274 sn] Tavuk 2 yemlige girdi (olume 11 sn vardi)
+[74.039 sn] Tavuk 1 acikti
+[74.039 sn] Tavuk 1 yemlige girdi (olume 6 sn vardi)
+[75.017 sn] Tavuk 0 acikti
+[76.019 sn] Tavuk 8 acikti
+[76.026 sn] Tavuk 7 acikti
+[76.026 sn] KESINTI: Tavuk 7 geldi, Tavuk 2 kovuldu
+[76.026 sn] Tavuk 7 yemlige girdi (olume 4 sn vardi)
+[76.026 sn] Tavuk 2 kovuldu, 4 sn yedi
+[78.022 sn] Tavuk 0 yemlige girdi (olume 6 sn vardi)
+[78.04 sn] Tavuk 8 yemlige girdi (olume 9 sn vardi)
+[81.472 sn] Tavuk 9 acikti
+[81.472 sn] Tavuk 9 yemlige girdi (olume 10 sn vardi)
+[82.03 sn] Tavuk 3 acikti
+[82.03 sn] KESINTI: Tavuk 3 geldi, Tavuk 9 kovuldu
+[82.03 sn] Tavuk 3 yemlige girdi (olume 7 sn vardi)
+[84.36 sn] Tavuk 2 acikti
+[87.044 sn] Tavuk 9 yemlige girdi (olume 4 sn vardi)
+[89.027 sn] Tavuk 7 acikti
+[90.001 sn] Simulasyon bitti. Olen tavuk sayisi: 0

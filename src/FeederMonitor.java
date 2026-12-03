@@ -40,11 +40,11 @@ public class FeederMonitor {
                 degisti.await(bitis - System.currentTimeMillis(), TimeUnit.MILLISECONDS);
             }
             if (t.kovuldu) {
-                return Math.max(0, t.kovulmaZamani - t.yemeBaslangic);
+                return Math.max(0, t.kovulmaZamani - t.yemeBaslangic) / 1000;
             }
             yiyenler.remove(t);
             yerlestir();
-            return t.C * 1000L;
+            return t.C;
         } finally {
             kilit.unlock();
         }
@@ -52,30 +52,45 @@ public class FeederMonitor {
 
     private void yerlestir() {
         while (!bekleyenler.isEmpty()) {
-            Chicken acil = bekleyenler.get(0);
-            for (Chicken c : bekleyenler) {
-                if (c.olumZamani < acil.olumZamani) acil = c;
-            }
-
+            Chicken acil = enAcilBekleyen();
             if (yiyenler.size() == KAPASITE) {
-                Chicken rahat = yiyenler.get(0);
-                for (Chicken c : yiyenler) {
-                    if (c.olumZamani > rahat.olumZamani) rahat = c;
-                }
+                Chicken rahat = enRahatYiyen();
                 if (acil.olumZamani >= rahat.olumZamani) break;
-
-                yiyenler.remove(rahat);
-                rahat.kovuldu = true;
-                rahat.kovulmaZamani = System.currentTimeMillis();
-                Log.yaz("KESINTI: Tavuk " + acil.id + " geldi, Tavuk " + rahat.id + " kovuldu");
+                kov(rahat, acil);
             }
-
-            bekleyenler.remove(acil);
-            yiyenler.add(acil);
-            acil.yemlikte = true;
-            Log.yaz("Tavuk " + acil.id + " yemlige girdi (olume " + (acil.olumZamani - System.currentTimeMillis()) / 1000 + " sn vardi)");
+            yemligeAl(acil);
         }
         degisti.signalAll();
+    }
+
+    private Chicken enAcilBekleyen() {
+        Chicken acil = bekleyenler.get(0);
+        for (Chicken c : bekleyenler) {
+            if (c.olumZamani < acil.olumZamani) acil = c;
+        }
+        return acil;
+    }
+
+    private Chicken enRahatYiyen() {
+        Chicken rahat = yiyenler.get(0);
+        for (Chicken c : yiyenler) {
+            if (c.olumZamani > rahat.olumZamani) rahat = c;
+        }
+        return rahat;
+    }
+
+    private void kov(Chicken rahat, Chicken acil) {
+        yiyenler.remove(rahat);
+        rahat.kovuldu = true;
+        rahat.kovulmaZamani = System.currentTimeMillis();
+        Log.yaz("KESINTI: Tavuk " + acil.id + " geldi, Tavuk " + rahat.id + " kovuldu");
+    }
+
+    private void yemligeAl(Chicken acil) {
+        bekleyenler.remove(acil);
+        yiyenler.add(acil);
+        acil.yemlikte = true;
+        Log.yaz("Tavuk " + acil.id + " yemlige girdi (olume " + (acil.olumZamani - System.currentTimeMillis()) / 1000 + " sn vardi)");
     }
 
     public String durumYazisi() {

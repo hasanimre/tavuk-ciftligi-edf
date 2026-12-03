@@ -33,8 +33,8 @@ public class Chicken extends Thread {
                 durum = ChickenState.ACIKTI;
                 Log.yaz("Tavuk " + id + " acikti");
 
-                long yenen = 0;
-                while (yenen == 0) {
+                long yenen;
+                do {
                     if (!yemlik.yemekIste(this)) {
                         durum = ChickenState.OLU;
                         Log.yaz("Tavuk " + id + " ACLIKTAN OLDU");
@@ -42,9 +42,9 @@ public class Chicken extends Thread {
                     }
                     yemeBaslangic = System.currentTimeMillis();
                     durum = ChickenState.YIYOR;
-                    yenen = yemlik.yemekYe(this) / 1000;
+                    yenen = yemlik.yemekYe(this);
                     durum = ChickenState.ACIKTI;
-                }
+                } while (yenen == 0);
 
                 if (yenen >= C) {
                     tokluk = T * 1000L;
